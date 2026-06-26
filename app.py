@@ -56,7 +56,7 @@ def get_account_credentials(region: str) -> str:
     elif r in {"BR", "US", "SAC", "NA"}:
         return "uid=4682784982&password=GHOST_TNVW1_RIZER_QTFT0"
     else:
-        return "uid=4760352198&password=JOKOWI_BYSTARGMR_fRpaJJTn"
+        return "uid=5340628439&password=whwhKINGPAINZY0tLxeAo3"
 
 # === Token Generation ===
 
